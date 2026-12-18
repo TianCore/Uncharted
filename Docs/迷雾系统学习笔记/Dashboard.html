@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>探索手记 · Unity 迷雾系统</title>
+  <link rel="stylesheet" href="dashboard/style.css">
+  <script src="dashboard/content.js" defer></script>
+  <script src="dashboard/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home" aria-label="探索手记首页">
+      <svg width="34" height="36" viewBox="0 0 36 38" fill="none" aria-hidden="true">
+        <rect y="1" width="36" height="36" rx="11" fill="#154d43"/>
+        <path d="M4 27 14 10l6 10 4-6 9 14H5Z" fill="#a7ceaf"/>
+        <path d="m5 27 9-17 3 6-3-1-2 4-1-1Z" fill="#fffbed"/>
+        <path d="M3 28q13-11 21-5l10 6H3Z" fill="#f4f3d8"/>
+        <circle cx="25" cy="10" r="3.1" fill="#f6aa5d"/>
+      </svg>探索手记
+    </a>
+    <nav aria-label="主导航">
+      <a href="#home" data-view="home">学习总览</a>
+      <a href="#lesson" data-view="lesson">课程学习</a>
+      <a href="#notes" data-view="notes">我的笔记</a>
+      <a href="#design" data-view="design">技术方案</a>
+    </nav>
+    <button class="btn backup" data-action="backup"><span data-icon="archive"></span>备份与恢复</button>
+  </div>
+</header>
+<div id="warning" class="wrap warning" role="alert" hidden></div>
+<main id="main" class="wrap"></main>
+<dialog id="popup" aria-labelledby="pop-title"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>请使用支持 JavaScript 的浏览器打开，或直接阅读同目录下的 Markdown 讲义。</noscript>
+</body>
+</html>

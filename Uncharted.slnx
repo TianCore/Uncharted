@@ -1,4 +1,7 @@
 ﻿<Solution>
+  <Project Path="Uncharted.Exploration.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="Uncharted.Exploration.Editor.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Uncharted.Exploration.Tests.csproj" />
 </Solution>

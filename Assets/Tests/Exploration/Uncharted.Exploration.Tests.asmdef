@@ -1,0 +1,14 @@
+{
+    "name": "Uncharted.Exploration.Tests",
+    "rootNamespace": "Uncharted.Exploration.Tests",
+    "references": [
+        "Uncharted.Exploration"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": false
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Uncharted.Exploration.Editor",
+    "rootNamespace": "Uncharted.Exploration.Editor",
+    "references": [
+        "Uncharted.Exploration"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ]
+}
